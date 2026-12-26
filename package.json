@@ -1,0 +1,9 @@
+{
+  "name": "yanzotools",
+  "private": true,
+  "type": "module",
+  "scripts": {},
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}

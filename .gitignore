@@ -7,3 +7,6 @@
 !/.idea/dictionaries/
 /.idea/dictionaries/*
 !/.idea/dictionaries/project.xml
+
+# Dependencies
+node_modules/

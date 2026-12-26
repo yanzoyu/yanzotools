@@ -1,0 +1,9 @@
+# AI
+/.agents/*
+!/.agents/skills/
+
+# IDE
+/.idea/*
+!/.idea/dictionaries/
+/.idea/dictionaries/*
+!/.idea/dictionaries/project.xml

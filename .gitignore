@@ -10,3 +10,7 @@
 
 # Dependencies
 node_modules/
+
+# Outputs
+dist/
+*.tsbuildinfo

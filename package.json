@@ -1,8 +1,10 @@
 {
-  "name": "yanzotools",
+  "name": "yanzotools-workspace",
   "private": true,
   "type": "module",
-  "scripts": {},
+  "scripts": {
+    "build": "tsc -b"
+  },
   "devDependencies": {
     "typescript": "^7.1.2"
   }

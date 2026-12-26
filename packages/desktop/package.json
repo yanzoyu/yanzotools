@@ -1,0 +1,15 @@
+{
+  "name": "@yanzotools/desktop",
+  "private": false,
+  "type": "module",
+  "scripts": {},
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}

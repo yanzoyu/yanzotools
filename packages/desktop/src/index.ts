@@ -1,1 +1,1 @@
-export {getLocalDataDir} from "./directories.js"
+export { getLocalDataDir } from "./directories.js";

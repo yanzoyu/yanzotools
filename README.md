@@ -2,7 +2,7 @@
 
 ## 工具包
 
-- [`@yanzotools/desktop`](packages/desktop/README.md) 提供桌面应用目录查询功能, 目前仅支持 Windows.
+- [`@yanzotools/desktop`](packages/desktop/README.md) 支持在 Windows 和 Linux 上查询桌面应用目录.
 
 ## 本地开发
 

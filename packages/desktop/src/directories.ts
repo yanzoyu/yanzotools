@@ -5,19 +5,14 @@ import { join } from "node:path";
 export interface AppDirs {
   /** 数据目录, 用于保存数据库等需要长期保留的数据. */
   readonly data: string;
-
   /** 配置目录, 用于保存用户偏好和快捷键设置等配置. */
   readonly config: string;
-
   /** 缓存目录, 用于存放缩略图等可重新生成的数据. */
   readonly cache: string;
-
   /** 状态目录, 用于保存窗口位置和最近打开的文件列表等运行状态. */
   readonly state: string;
-
   /** 日志目录, 用于存放应用运行日志. */
   readonly log: string;
-
   /** 临时目录, 用于存放解压或转换文件时产生的中间文件. */
   readonly temp: string;
 }

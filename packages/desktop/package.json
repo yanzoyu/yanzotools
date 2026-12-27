@@ -1,6 +1,6 @@
 {
   "name": "@yanzotools/desktop",
-  "version": "0.1.1-snapshot",
+  "version": "0.1.1",
   "description": "用于 Node.js 桌面应用开发的工具集.",
   "license": "MIT",
   "repository": {
